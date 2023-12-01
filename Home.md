@@ -1,1 +1,3 @@
-Welcome to the niji wiki!
+# Niji wiki
+
+TODO
